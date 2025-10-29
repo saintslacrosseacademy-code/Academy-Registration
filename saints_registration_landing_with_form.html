@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saints Lacrosse Club — Registration</title>
+  <style>
+    :root{
+      --gold:#C7A76C;
+      --black:#0F0F10;
+      --white:#FFFFFF;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      background:var(--black);
+      color:var(--white);
+      line-height:1.5;
+    }
+    header{
+      padding:28px 20px 12px;
+      text-align:center;
+    }
+    .brand{
+      font-weight:800;
+      letter-spacing:.06em;
+      font-size:28px;
+      color:var(--gold);
+      text-transform:uppercase;
+    }
+    .sub{
+      opacity:.9;
+      font-size:13px;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      margin-top:4px;
+    }
+    .card{
+      max-width:720px;
+      margin:14px auto;
+      padding:22px;
+      border:1px solid #2b2b2b;
+      border-radius:14px;
+      background:linear-gradient(180deg,#141416, #0b0b0c);
+      box-shadow:0 6px 24px rgba(0,0,0,.35);
+    }
+    h1{
+      margin:0 0 6px;
+      font-size:26px;
+    }
+    .pill{
+      display:inline-block;
+      background:rgba(199,167,108,.15);
+      color:var(--gold);
+      border:1px solid rgba(199,167,108,.4);
+      border-radius:999px;
+      padding:6px 12px;
+      font-size:12px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      margin-top:6px;
+    }
+    .details{
+      margin:14px 0;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:8px;
+    }
+    .detail{
+      border:1px dashed #2b2b2b;
+      border-radius:10px;
+      padding:10px 12px;
+      background:rgba(255,255,255,.02);
+      font-size:14px;
+    }
+    .detail b{ color:var(--gold); }
+    .cta{
+      display:block;
+      width:100%;
+      text-align:center;
+      text-decoration:none;
+      background:var(--gold);
+      color:#0c0b09;
+      border:none;
+      border-radius:12px;
+      font-weight:800;
+      font-size:18px;
+      padding:16px 18px;
+      margin-top:10px;
+      transition:transform .08s ease, filter .2s ease;
+    }
+    .cta:hover{ filter:brightness(1.05); transform:translateY(-1px); }
+    .foot{
+      text-align:center;
+      opacity:.65;
+      font-size:12px;
+      padding:20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Saints Lacrosse Club</div>
+    <div class="sub">First Stick Academy — Inaugural Season</div>
+  </header>
+
+  <main class="card">
+    <h1>Registration Open</h1>
+    <div class="pill">$300 per player</div>
+
+    <div class="details">
+      <div class="detail"><b>Schedule</b><br>10 practices • Every Saturday</div>
+      <div class="detail"><b>Dates</b><br>Begins Nov. 15 • Ends Feb. 7</div>
+      <div class="detail"><b>What You Get</b><br>Skill development, small-sided games, team culture</div>
+      <div class="detail"><b>Who</b><br>Boys & Girls • New & developing players</div>
+    </div>
+
+    <a class="cta" href="https://forms.gle/7ahWY99JziQeSpSQ9" target="_blank" rel="noopener">Register Now</a>
+  </main>
+
+  <div class="foot">Questions? Email <a href="mailto:info@saintslaxclub.com" style="color:#d9c493">info@saintslaxclub.com</a></div>
+</body>
+</html>
